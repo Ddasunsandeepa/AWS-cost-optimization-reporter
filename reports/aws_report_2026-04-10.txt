@@ -1,0 +1,12 @@
+AWS Resource Report - 2026-04-10
+---------------------------------
+
+ S3 Buckets:
+2026-04-05 11:40:08 my-first-bucket-2026-unique123
+
+ EC2 Instances (Running):
+i-01e4a8b0b68b0b1ec
+
+ Lambda Functions:
+
+ IAM Users:
